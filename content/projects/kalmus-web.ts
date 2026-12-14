@@ -14,7 +14,7 @@ Built with a three-person team under a faculty mentor. My work includes the web 
 
 The browser uploads large video files in chunks. Next.js API routes assemble the upload and generate a SLURM batch script. A compute node runs the Python analysis, then writes metadata, summaries, color barcodes, and visualization data to shared NFS storage. The frontend polls job state and renders the completed outputs with Plotly.js. A shared SQLite film catalog supports search, edition metadata, duplicate detection, and admin curation.
 
-Recent team updates add film selection and year and brightness filters to the interactive film map, plus a Most-vivid color metric for analysis.
+Team updates add film selection and year and brightness filters to the interactive film map. The Perceptual color metric, formerly Most-vivid, now blends its selected color equally with the frame average. Perceptual color analyses can also produce a companion Average barcode in the same processing run, reusing an existing matching result when available.
 
 ## Film requests
 
